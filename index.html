@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para a Lucy 我爱你</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="hero">
+    <p class="flags" aria-hidden="true">🇧🇷 ❤ 🇨🇳</p>
+    <h1 id="nome">Lucy Zhen</h1>
+    <p class="zh">我爱你</p>
+    <p class="sub">Eu te amo</p>
+    <img id="foto" src="foto.jpg" alt="Nós dois" onerror="this.remove()">
+  </section>
+
+  <section>
+    <h2>Estamos juntos há</h2>
+    <div class="counter" id="contador" aria-live="off"></div>
+    <p class="zh small">我们在一起已经这么久了</p>
+  </section>
+
+  <section>
+    <h2>Por que eu te amo</h2>
+    <ul id="motivos" class="reasons"></ul>
+  </section>
+
+  <section>
+    <button id="carta-btn" aria-expanded="false" aria-controls="carta">Abrir minha carta 💌</button>
+    <article id="carta" hidden></article>
+  </section>
+
+  <section>
+    <button id="coracoes" class="ghost">Clique aqui ❤</button>
+  </section>
+
+  <footer><p class="zh">永远在一起</p><p>Para sempre juntos</p></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

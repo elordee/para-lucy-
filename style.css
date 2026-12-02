@@ -1,0 +1,30 @@
+:root{--bg:#fff3ef;--ink:#4a1420;--red:#b3202f;--gold:#e9a21b;--green:#1b8a5a;--card:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+main{max-width:36rem;margin:0 auto;padding:2rem 1.25rem 4rem;text-align:center}
+section{margin-bottom:3rem}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.6rem,12vw,4rem);color:var(--red);margin:.2rem 0}
+h2{font-family:Georgia,serif;font-size:1.4rem;color:var(--green);margin:0 0 1rem}
+.zh{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--red);font-size:2rem;font-weight:700;margin:0}
+.zh.small{font-size:1rem;font-weight:400;margin-top:.75rem}
+.sub{font-size:1.2rem;margin:.2rem 0 1.5rem}
+.flags{font-size:1.6rem;margin:0}
+#foto{width:min(16rem,80%);aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid var(--gold);box-shadow:0 8px 24px rgba(179,32,47,.25)}
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem}
+.counter div{background:var(--card);border:2px solid var(--gold);border-radius:.8rem;padding:.7rem .2rem}
+.counter strong{display:block;font-size:1.8rem;color:var(--red);font-variant-numeric:tabular-nums}
+.counter span{font-size:.8rem}
+.reasons{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;text-align:left}
+.reasons li{background:var(--card);border-left:6px solid var(--red);border-radius:.6rem;padding:.8rem 1rem;box-shadow:0 2px 8px rgba(74,20,32,.08)}
+.reasons .zh-line{display:block;margin-top:.2rem;color:var(--red);font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif}
+button{font:inherit;font-weight:700;padding:.85rem 1.8rem;border-radius:999px;border:0;background:var(--red);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--red);border:2px solid var(--red)}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#carta{margin-top:1.25rem;background:var(--card);border:2px solid var(--gold);border-radius:1rem;padding:1.5rem;text-align:left;font-family:Georgia,serif}
+#carta[hidden]{display:none}
+#carta p{margin:0 0 1rem}
+footer{color:var(--red)}
+.heart{position:fixed;bottom:-2rem;pointer-events:none;animation:subir 3s ease-out forwards;z-index:10}
+@keyframes subir{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.heart{animation-duration:.01s}}
+@media (max-width:26rem){.counter strong{font-size:1.4rem}}
